@@ -3,6 +3,8 @@
 Watch the complete working demo of ShelfSpace Library Management System:
 
 [Watch ShelfSpace Project Demo on LinkedIn](https://lnkd.in/p/dqCw5gta)
+
+
 A full-stack Library Management System developed using Java, Spring Boot, Spring Data JPA, Hibernate, MySQL, HTML, CSS, and JavaScript.
 
 ShelfSpace is a web-based application designed to simplify library operations by providing separate functionalities for administrators and students. It helps manage books, members, borrowing activities, returns, and overdue fines through an easy-to-use interface.
