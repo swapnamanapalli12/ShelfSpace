@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShelfSpace | Books</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="student-dashboard.html" class="logo" id="siteLogo">ShelfSpace</a>
+    <nav id="mainNavigation">
+        <!-- Navigation is created according to the logged-in role -->
+    </nav>
+    <button type="button" id="booksLogoutButton" class="nav-button">
+        Logout
+    </button>
+</header>
+
+<main class="dashboard-container">
+
+    <div class="page-heading">
+        <p class="eyebrow">LIBRARY COLLECTION</p>
+        <h1 id="booksPageTitle">Explore Library Books</h1>
+        <p id="booksPageDescription">Browse the books available in our library.</p>
+    </div>
+
+    <section class="form-card" id="bookManagementForm" hidden>
+        <h2 id="bookFormTitle">Add New Book</h2>
+
+        <form id="bookForm">
+            <input type="hidden" id="bookId">
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="title">Book Title</label>
+                    <input type="text" id="title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="author">Author</label>
+                    <input type="text" id="author" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="isbn">ISBN</label>
+                    <input type="text" id="isbn">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <input type="text" id="category">
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" min="0" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary" id="bookSubmitButton">
+                Add Book
+            </button>
+
+            <button type="button" id="cancelBookEdit" class="btn-secondary">
+                Cancel
+            </button>
+
+            <p id="bookMessage" class="message"></p>
+        </form>
+    </section>
+
+    <section class="table-section">
+        <h2 id="booksListTitle">Available Books</h2>
+
+        <div class="toolbar">
+            <input type="search" id="bookSearch"
+                   placeholder="Search by title or author">
+
+            <button type="button" id="refreshBooks">Refresh</button>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Author</th>
+                        <th>Category</th>
+                        <th>Total</th>
+                        <th>Available</th>
+                        <th id="actionsHeader" hidden>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="booksTableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="booksMessage" class="message"></p>
+    </section>
+
+</main>
+
+<script src="js/books.js"></script>
+</body>
+</html>
+

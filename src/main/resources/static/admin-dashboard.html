@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShelfSpace | Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="admin-dashboard.html" class="logo">ShelfSpace Admin</a>
+    <nav>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="books.html">Books</a>
+        <a href="members.html">Members</a>
+        <a href="loans.html">Issue & Return</a>
+        <a href="index.html">Home</a>
+    </nav>
+    <button type="button" id="logoutButton" class="nav-button">Logout</button>
+</header>
+
+<main class="dashboard-container">
+    <div class="page-heading">
+        <p class="eyebrow">ADMIN PANEL</p>
+        <h1>Dashboard Overview</h1>
+        <p>Manage your library from one place.</p>
+    </div>
+
+    <section class="stats-grid">
+        <div class="stat-card">
+            <h3>Total Books</h3>
+            <p id="totalBooks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Total Members</h3>
+            <p id="totalMembers">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Issued Books</h3>
+            <p id="issuedBooks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Returned Books</h3>
+            <p id="returnedBooks">0</p>
+        </div>
+    </section>
+
+    <section class="dashboard-links">
+        <h2>Library Management</h2>
+
+        <div class="management-grid">
+            <a href="books.html" class="management-card">
+                <h3>Book Management</h3>
+                <p>Add, update, view and delete books.</p>
+            </a>
+
+            <a href="members.html" class="management-card">
+                <h3>Member Management</h3>
+                <p>Manage library members.</p>
+            </a>
+
+            <a href="loans.html" class="management-card">
+                <h3>Issue & Return</h3>
+                <p>Issue books and manage returns.</p>
+            </a>
+        </div>
+    </section>
+</main>
+
+<script src="js/admin.js"></script>
+</body>
+</html>

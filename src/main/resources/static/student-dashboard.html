@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShelfSpace | Student Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="student-dashboard.html" class="logo">ShelfSpace</a>
+    <nav>
+        <a href="student-dashboard.html">My Dashboard</a>
+        <a href="books.html">Explore Books</a>
+        <a href="index.html">Home</a>
+    </nav>
+    <button type="button" id="studentLogoutButton" class="nav-button">
+        Logout
+    </button>
+</header>
+
+<main class="dashboard-container">
+    <div class="page-heading">
+        <p class="eyebrow">STUDENT PORTAL</p>
+        <h1>My Library Dashboard</h1>
+        <p id="studentWelcome">Welcome to ShelfSpace!</p>
+    </div>
+
+    <section class="stats-grid">
+        <div class="stat-card">
+            <h3>My Issued Books</h3>
+            <p id="myIssuedBooks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Returned Books</h3>
+            <p id="myReturnedBooks">0</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>Pending Fine</h3>
+            <p id="myPendingFine">₹0</p>
+        </div>
+    </section>
+
+    <section class="table-section">
+        <h2>My Borrowed Books</h2>
+
+        <div class="toolbar">
+            <button type="button" id="refreshMyLoans">Refresh</button>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Loan ID</th>
+                        <th>Book</th>
+                        <th>Issue Date</th>
+                        <th>Due Date</th>
+                        <th>Return Date</th>
+                        <th>Status</th>
+                        <th>Fine</th>
+                    </tr>
+                </thead>
+                <tbody id="myLoansTableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="studentMessage" class="message"></p>
+    </section>
+
+    <div class="dashboard-links">
+        <a href="books.html" class="btn-primary">Explore Library Books</a>
+    </div>
+</main>
+
+<script src="js/student.js"></script>
+</body>
+</html>

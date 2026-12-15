@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShelfSpace | Members</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">ShelfSpace</a>
+    <nav>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="books.html">Books</a>
+        <a href="members.html">Members</a>
+        <a href="loans.html">Issue & Return</a>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+    <div class="page-heading">
+        <p class="eyebrow">MEMBER RECORDS</p>
+        <h1>Member Management</h1>
+        <p>Add and manage library members.</p>
+    </div>
+
+    <section class="form-card">
+        <h2 id="memberFormTitle">Add New Member</h2>
+
+        <form id="memberForm">
+            <input type="hidden" id="memberId">
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary" id="memberSubmitButton">
+                Add Member
+            </button>
+
+            <button type="button" id="cancelMemberEdit" class="btn-secondary">
+                Cancel
+            </button>
+
+            <p id="memberMessage" class="message"></p>
+        </form>
+    </section>
+
+    <section class="table-section">
+        <h2>All Members</h2>
+
+        <div class="toolbar">
+            <input type="search" id="memberSearch"
+                   placeholder="Search members">
+            <button type="button" id="refreshMembers">Refresh</button>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Full Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="membersTableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="membersMessage" class="message"></p>
+    </section>
+</main>
+
+<script src="js/members.js"></script>
+</body>
+</html>

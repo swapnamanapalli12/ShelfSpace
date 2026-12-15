@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShelfSpace | Issue & Return</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">ShelfSpace</a>
+    <nav>
+        <a href="admin-dashboard.html">Dashboard</a>
+        <a href="books.html">Books</a>
+        <a href="members.html">Members</a>
+        <a href="loans.html">Issue & Return</a>
+    </nav>
+</header>
+
+<main class="dashboard-container">
+    <div class="page-heading">
+        <p class="eyebrow">LIBRARY TRANSACTIONS</p>
+        <h1>Issue & Return Books</h1>
+        <p>Manage book borrowing and returns.</p>
+    </div>
+
+    <section class="form-card">
+        <h2>Issue a Book</h2>
+
+        <form id="loanForm">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="bookId">Book ID</label>
+                    <input type="number" id="bookId" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="memberId">Member ID</label>
+                    <input type="number" id="memberId" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dueDate">Due Date</label>
+                    <input type="date" id="dueDate" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-primary">Issue Book</button>
+            <p id="loanMessage" class="message"></p>
+        </form>
+    </section>
+
+    <section class="table-section">
+        <h2>Loan Records</h2>
+
+        <div class="toolbar">
+            <button type="button" id="refreshLoans">Refresh Records</button>
+        </div>
+
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Loan ID</th>
+                        <th>Book</th>
+                        <th>Member</th>
+                        <th>Issue Date</th>
+                        <th>Due Date</th>
+                        <th>Return Date</th>
+                        <th>Status</th>
+                        <th>Fine</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="loansTableBody"></tbody>
+            </table>
+        </div>
+
+        <p id="loansListMessage" class="message"></p>
+    </section>
+</main>
+
+<script src="js/loans.js"></script>
+</body>
+</html>

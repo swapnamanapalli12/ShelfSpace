@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShelfSpace | Login</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">ShelfSpace</a>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="books.html">Explore Books</a>
+        <a href="register.html">Register</a>
+    </nav>
+</header>
+
+<main class="auth-container">
+    <div class="auth-card">
+        <p class="eyebrow">WELCOME BACK</p>
+        <h1>Login to ShelfSpace</h1>
+        <p>Enter your account details to continue.</p>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password"
+                       placeholder="Enter your password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="role">Login As</label>
+                <select id="role" name="role" required>
+                    <option value="">Select Role</option>
+                    <option value="ADMIN">Admin</option>
+                    <option value="STUDENT">Student</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-primary">Login</button>
+            <p id="loginMessage" class="message"></p>
+        </form>
+
+        <p class="auth-link">
+            Don't have an account?
+            <a href="register.html">Register here</a>
+        </p>
+        <a href="index.html">Back to Home</a>
+    </div>
+</main>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

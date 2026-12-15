@@ -1,0 +1,51 @@
+
+package com.swapna.shelfspace.controller;
+
+import com.swapna.shelfspace.dto.MemberRequest;
+import com.swapna.shelfspace.entity.Member;
+import com.swapna.shelfspace.service.MemberService;
+import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.*;
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/members")
+public class MemberController {
+
+    private final MemberService service;
+
+    public MemberController(MemberService service) {
+        this.service = service;
+    }
+
+    @GetMapping
+    public List<Member> getAllMembers() {
+        return service.getAll();
+    }
+
+    @GetMapping("/{id}")
+    public Member getMemberById(@PathVariable Long id) {
+        return service.getById(id);
+    }
+
+    @PostMapping
+    @ResponseStatus(HttpStatus.CREATED)
+    public Member registerMember(
+            @Valid @RequestBody MemberRequest request) {
+        return service.create(request);
+    }
+
+    @PutMapping("/{id}")
+    public Member updateMember(
+            @PathVariable Long id,
+            @Valid @RequestBody MemberRequest request) {
+        return service.update(id, request);
+    }
+
+    @DeleteMapping("/{id}")
+    @ResponseStatus(HttpStatus.NO_CONTENT)
+    public void deleteMember(@PathVariable Long id) {
+        service.delete(id);
+    }
+}
